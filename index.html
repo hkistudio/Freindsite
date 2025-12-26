@@ -1,0 +1,83 @@
+<!DOCTYPE html> <html> <head> <title>For You ❤️</title>
+
+    <style> body { background: linear-gradient(to right, #ff9a9e, #fad0c4); font-family: 'Segoe UI', sans-serif; text-align: center; height: 100vh; 
+            overflow: hidden;
+nano index.html }
+
+        h1 {
+            margin-top: 80px;
+            color: #fff;
+            font-size: 40px;
+        }
+
+        h2 {
+            color: #fff;
+            font-weight: normal;
+        }
+
+        button {
+            font-size: 22px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            position: absolute;
+        }
+
+        #yes {
+            background-color: #ff3366;
+            color: white;
+            left: 40%;
+            top: 60%;
+        }
+
+        #no {
+            background-color: white;
+            color: #ff3366;
+            left: 55%;
+            top: 60%;
+        }
+
+        #message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 32px;
+    color: white;
+    text-align: center;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Hey ❤️</h1>
+    <h2>Will you be with me forever?</h2>
+
+    <button id="yes" onclick="yesClick()">Yes 💖</button>
+    <button id="no" onmouseover="moveNo()">No 🙃</button>
+
+    <div id="message"></div>
+
+    <script>
+        function yesClick() {
+    document.getElementById("yes").style.display = "none";
+    document.getElementById("no").style.display = "none";
+
+    document.getElementById("message").innerHTML =
+    "You just made my world complete 💕🥹<br><br>I promise to always care for you 🌹";
+}
+
+
+        function moveNo() {
+            var x = Math.random() * (window.innerWidth - 150);
+            var y = Math.random() * (window.innerHeight - 150);
+            document.getElementById("no").style.left = x + "px";
+            document.getElementById("no").style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html> 
